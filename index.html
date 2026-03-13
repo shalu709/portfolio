@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shalu Kushwaha - Web Developer & DSA Enthusiast. B.Sc. Student at Sharda University." />
+  <title>Shalu Kushwaha | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">SK<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span> Available for opportunities</div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Shalu</span><br />
+        <span class="typewriter" id="typewriter"></span>
+      </h1>
+      <p class="hero-desc">B.Sc. Student at Sharda University · Self-taught Web Developer · DSA Enthusiast in C++</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card glass">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num">C++</span>
+          <span class="stat-label">DSA Language</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num">HTML/CSS</span>
+          <span class="stat-label">Web Stack</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-wrapper glass">
+        <div class="avatar-ring"></div>
+        <div class="avatar-inner">
+          <i class="fas fa-code avatar-icon"></i>
+        </div>
+        <div class="floating-badge badge-html glass">HTML</div>
+        <div class="floating-badge badge-css glass">CSS</div>
+        <div class="floating-badge badge-cpp glass">C++</div>
+        <div class="floating-badge badge-dsa glass">DSA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I <span class="gradient-text">Am</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text glass">
+          <p>I'm <strong>Shalu Kushwaha</strong>, a passionate B.Sc. student at Sharda University with a love for building clean, responsive websites using HTML and CSS.</p>
+          <p>Beyond web development, I'm actively grinding Data Structures & Algorithms in C++ — sharpening my problem-solving skills one challenge at a time.</p>
+          <p>I'm a proud alumna of DAV Kathmandu, and I'm constantly looking for opportunities to grow as a developer and contribute to real-world projects.</p>
+          <div class="about-tags">
+            <span class="tag">🎓 Sharda University</span>
+            <span class="tag">💻 Web Developer</span>
+            <span class="tag">🧠 DSA Learner</span>
+            <span class="tag">🌏 DAV Kathmandu Alum</span>
+            <span class="tag">🚀 Open to Work</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="info-card glass">
+            <i class="fas fa-map-marker-alt card-icon"></i>
+            <div>
+              <h4>Location</h4>
+              <p>Noida, India</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-graduation-cap card-icon"></i>
+            <div>
+              <h4>Education</h4>
+              <p>B.Sc. · Sharda University</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-briefcase card-icon"></i>
+            <div>
+              <h4>Status</h4>
+              <p>Open to Opportunities</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-heart card-icon"></i>
+            <div>
+              <h4>Interests</h4>
+              <p>Web Dev · DSA · Open Source</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Toolkit</span>
+        <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass" data-skill="HTML5">
+          <div class="skill-icon" style="color:#e34f26"><i class="fab fa-html5"></i></div>
+          <h4>HTML5</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-card glass" data-skill="CSS3">
+          <div class="skill-icon" style="color:#264de4"><i class="fab fa-css3-alt"></i></div>
+          <h4>CSS3</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-card glass" data-skill="C++">
+          <div class="skill-icon" style="color:#00599c"><i class="fas fa-code"></i></div>
+          <h4>C++</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-card glass" data-skill="DSA">
+          <div class="skill-icon" style="color:#a855f7"><i class="fas fa-sitemap"></i></div>
+          <h4>DSA</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+        <div class="skill-card glass" data-skill="Git">
+          <div class="skill-icon" style="color:#f05032"><i class="fab fa-git-alt"></i></div>
+          <h4>Git</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+        <div class="skill-card glass" data-skill="GitHub">
+          <div class="skill-icon" style="color:#ffffff"><i class="fab fa-github"></i></div>
+          <h4>GitHub</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          <span class="skill-pct">72%</span>
+        </div>
+        <div class="skill-card glass" data-skill="Responsive">
+          <div class="skill-icon" style="color:#06b6d4"><i class="fas fa-mobile-alt"></i></div>
+          <h4>Responsive Design</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-card glass" data-skill="Problem Solving">
+          <div class="skill-icon" style="color:#f59e0b"><i class="fas fa-brain"></i></div>
+          <h4>Problem Solving</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass">
+          <div class="project-img"><i class="fas fa-globe project-icon"></i></div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span></div>
+            <h3>Personal Portfolio</h3>
+            <p>A modern, responsive portfolio website showcasing my skills and projects with glassmorphism design.</p>
+            <div class="project-links">
+              <a href="https://github.com/shalu709" class="plink" target="_blank"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="plink plink-live"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass">
+          <div class="project-img"><i class="fas fa-laptop-code project-icon"></i></div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">C++</span></div>
+            <h3>DSA Practice Tracker</h3>
+            <p>A tracking interface to monitor DSA problem-solving progress across various topics and difficulty levels.</p>
+            <div class="project-links">
+              <a href="https://github.com/shalu709" class="plink" target="_blank"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="plink plink-live"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass featured-card">
+          <div class="featured-label">⭐ Featured</div>
+          <div class="project-img"><i class="fas fa-paint-brush project-icon"></i></div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Design</span></div>
+            <h3>UI Component Library</h3>
+            <p>A collection of reusable, beautifully styled UI components built with pure HTML and CSS.</p>
+            <div class="project-links">
+              <a href="https://github.com/shalu709" class="plink" target="_blank"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="plink plink-live"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="projects-cta">
+        <a href="https://github.com/shalu709" target="_blank" class="btn btn-ghost"><i class="fab fa-github"></i> View All on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-desc">I'm open to internships, collaborations, and exciting projects. Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="https://github.com/shalu709" target="_blank" class="contact-link glass">
+              <i class="fab fa-github"></i>
+              <div><h4>GitHub</h4><p>github.com/shalu709</p></div>
+            </a>
+            <a href="mailto:shalu709@example.com" class="contact-link glass">
+              <i class="fas fa-envelope"></i>
+              <div><h4>Email</h4><p>Drop me a message</p></div>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" class="contact-link glass">
+              <i class="fab fa-linkedin"></i>
+              <div><h4>LinkedIn</h4><p>Connect with me</p></div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Message" class="form-input form-textarea" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <span class="footer-logo">SK<span class="dot">.</span></span>
+      <p>Designed & Built by <strong>Shalu Kushwaha</strong> · 2026</p>
+      <div class="footer-socials">
+        <a href="https://github.com/shalu709" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
